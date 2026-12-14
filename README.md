@@ -120,6 +120,9 @@ ORCID: [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)
 
 ---
 
-**Quantum ESPRESSO Phase Transition Machine — Version 1.0.0**
+How-to-run Example
+[https://github.com/user-attachments/assets/ea0dc64a-fbfb-4f4e-a87e-3a3a4bf13885](https://github.com/user-attachments/assets/ea0dc64a-fbfb-4f4e-a87e-3a3a4bf13885)
+
+**Quantum ESPRESSO Phase Transition Machine — Version 1.0.1**
 
 Copyright © 2026 Ashkan Shekaari. All rights reserved.
