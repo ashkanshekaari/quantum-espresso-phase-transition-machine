@@ -2,12 +2,12 @@
 
 **A graphical application for calculating phase transition from only cp.pos of Quantum ESPRESSO**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732838.svg)](https://doi.org/10.5281/zenodo.24732838)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25184914.svg)](https://doi.org/10.5281/zenodo.25184914)
 
 **Version:** 1.0.1  
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
-**License:** NC-REUL v1.0
+**License:** REUL v1.0
 
 ---
 
@@ -17,7 +17,9 @@ Quantum ESPRESSO Phase Transition Machine is a graphical software application de
 
 The application provides automated computational tools for studying atomic arrangements, structural evolution, and dynamical behavior.
 
-It is designed to simplify the post-processing of molecular dynamics simulations through an accessible graphical interface.
+It is designed to simplify the post-processing of CPMD simulations through an accessible graphical interface.
+
+The phase transition calculation includes radial distribution function (RDF), mean-square displacement (MSD) of each atom of the unit cell, and root-mean-square bond length fluctuation or the Lindemann index.
 
 ## Features
 
@@ -26,21 +28,25 @@ It is designed to simplify the post-processing of molecular dynamics simulations
 - Mean Square Displacement (MSD) calculation for individual atoms
 - Lindemann index calculation
 - Automated trajectory analysis
-- Numerical output generation
-- Visualization-ready analysis results
+- Numerical output files of RDF and MSD (Visualization-ready analysis results)
 
 ## Input Data
 
 The application accepts atomic trajectory data in the Quantum ESPRESSO `cp.pos` format.
+
+A sample `cp.pos` file is provided in the `examples` directory to help users test the software.
+
+Download the sample file and load it into the application to explore its functionality.
 
 Trajectory files generated using other molecular dynamics packages can also be analyzed after conversion to a compatible `cp.pos` format.
 
 ## How to Use
 
 1. Load the Quantum ESPRESSO `cp.pos` file or a compatible atomic trajectory file.
-2. Replace the default parameters with the settings corresponding to your molecular dynamics simulation.
+2. Replace the default parameters with the settings corresponding to your CPMD input file.
 3. Click on **Run Analysis**.
 4. Access the generated results in the `results` directory.
+5. [Click to watch the tutorial](https://github.com/user-attachments/assets/ea0dc64a-fbfb-4f4e-a87e-3a3a4bf13885)
 
 ## Analysis Methods
 
@@ -79,6 +85,8 @@ chmod +x Quantum-ESPRESSO-Phase-Transition-Machine
 ./Quantum-ESPRESSO-Phase-Transition-Machine
 ```
 
+Alternatively, right-click the executable file and select `Execute`.
+
 No separate Python environment or package installation is required when using the precompiled executable.
 
 ## Scientific Reference
@@ -97,17 +105,15 @@ https://doi.org/10.1088/2053-1591/aaeaa6
 
 If you use this software in your research, please cite:
 
-Shekaari, A. (2026). *Quantum ESPRESSO Phase Transition Machine* (Version 1.0.0). Zenodo.
+Shekaari, A. (2026). *Quantum ESPRESSO Phase Transition Machine* (Version 1.0.1). Zenodo.
 
-https://doi.org/10.5281/zenodo.24732838
+https://doi.org/10.5281/zenodo.25184914
 
 ## License
 
-This software is distributed under the **Ashkan Shekaari Non-Commercial Research and Educational Use License (NC-REUL), Version 1.0**.
+This software is distributed under the Ashkan Shekaari Research and Educational Use License (REUL), Version 1.0.
 
-The license permits free use for non-commercial academic research, scientific investigation, teaching, education, and personal learning.
-
-Commercial use requires prior written permission from the copyright holder.
+The license permits free use of the software for commercial and non-commercial purposes, including academic research, scientific investigation, teaching, education, and personal learning, subject to the terms and conditions of the license.
 
 Please refer to the accompanying `LICENSE` file for the complete terms and conditions.
 
@@ -115,14 +121,9 @@ Please refer to the accompanying `LICENSE` file for the complete terms and condi
 
 **Ashkan Shekaari, Ph.D.**
 
-Solid-State Physics  
 ORCID: [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)
 
 ---
-
-## How-to-run Example
-
-[Click to watch the tutorial](https://github.com/user-attachments/assets/ea0dc64a-fbfb-4f4e-a87e-3a3a4bf13885)
 
 
 
