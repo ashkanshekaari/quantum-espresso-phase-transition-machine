@@ -1,10 +1,10 @@
 # Quantum ESPRESSO Phase Transition Machine
 
-**A Graphical Application for Molecular Dynamics Analysis and Phase Transition Investigation**
+**A graphical application for calculating phase transition from only cp.pos of Quantum ESPRESSO**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24732838.svg)](https://doi.org/10.5281/zenodo.24732838)
 
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
 **License:** NC-REUL v1.0
