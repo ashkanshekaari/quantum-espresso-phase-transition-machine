@@ -81,8 +81,8 @@ Download the precompiled Linux executable from the [GitHub Releases](../../relea
 Open a terminal in the download directory and execute:
 
 ```bash
-chmod +x Quantum-ESPRESSO-Phase-Transition-Machine
-./Quantum-ESPRESSO-Phase-Transition-Machine
+chmod +x Quantum_ESPRESSO_Phase_Transition_Machine
+./Quantum_ESPRESSO_Phase_Transition_Machine
 ```
 
 Alternatively, right-click the executable file and select `Execute`.
