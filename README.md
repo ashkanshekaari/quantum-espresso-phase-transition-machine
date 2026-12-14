@@ -7,7 +7,7 @@
 **Version:** 1.0.1  
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
-**License:** REUL v1.0
+**License:** CC BY-ND 4.0
 
 ---
 
@@ -111,9 +111,7 @@ https://doi.org/10.5281/zenodo.25184914
 
 ## License
 
-This software is distributed under the Ashkan Shekaari Research and Educational Use License (REUL), Version 1.0.
-
-The license permits free use of the software for commercial and non-commercial purposes, including academic research, scientific investigation, teaching, education, and personal learning, subject to the terms and conditions of the license.
+CC BY-ND 4.0
 
 Please refer to the accompanying `LICENSE` file for the complete terms and conditions.
 
