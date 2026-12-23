@@ -81,11 +81,11 @@ Download the precompiled Linux executable from the [GitHub Releases](../../relea
 Open a terminal in the download directory and execute:
 
 ```bash
-chmod +x Quantum_ESPRESSO_Phase_Transition_Machine
-./Quantum_ESPRESSO_Phase_Transition_Machine
+chmod +x QEPTM.x
+./QEPTM.x
 ```
 
-Alternatively, right-click the executable file and select `Execute`.
+Alternatively, right-click the executable `QEPTM.x` file and select `Execute`.
 
 No separate Python environment or package installation is required when using the precompiled executable.
 
